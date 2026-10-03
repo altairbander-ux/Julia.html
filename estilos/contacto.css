@@ -1,0 +1,26 @@
+/* selector de clase */
+
+.formulario {
+    background-color: rgb(255, 145, 0);
+    padding: 20px;
+    border-radius: 5px;
+    max-width: 400px;
+    margin: 20px auto;
+}
+
+.formulario-label {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1em;
+    font-weight: bold;
+    text-align: left;
+    color: rgb(34, 34, 63);
+}
+
+/* selector de id */
+
+#contenedor {
+    color: white;
+    background-color: #333;
+    margin: 0 auto;
+    padding: 20px;
+}

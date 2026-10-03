@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    
+    <meta charset="UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Contacto</title>
+
+    <!-- Estilos generales compartidos con el home -->
+
+    <link rel="stylesheet" href="../CSS/STYLESHEET.CSS">
+    
+    <!-- Estilos específicos de la página de contacto -->
+   
+    <link rel="stylesheet" href="../estilos/contacto.css">
+
+</head>
+
+        <!-- ==================== BODY ==================== -->
+
+
+<body>
+
+    <!-- ==================== HEADER ==================== -->
+
+    <!-- Mismo header que en index.html para mantener consistencia -->
+
+    <header CLASS="header">
+        <!-- ==================== NAV ==================== -->
+
+        <nav>
+            <a href="../index.html">
+            
+                <img src="../IMG/logo.png" alt="Logo de la tienda">
+            
+            </a>
+
+            <div class="contenedor">
+
+                <ul class="nav-lista">
+
+                    <li class="nav-lista-item"><a class="nav-lista-item-enlace" href="../index.html">Inicio</a></li>
+                    
+                    <li class="nav-lista-item"><a class="nav-lista-item-enlace" href="Nosotros.html">Nosotros</a></li>
+                    
+                    <li class="nav-lista-item"><a class="nav-lista-item-enlace" href="Productos.html">Productos</a></li>
+                    
+                    <li class="nav-lista-item"><a class="nav-lista-item-enlace" href="Servicio.html">Servicio</a></li>
+                    
+                    <li class="nav-lista-item"><a class="nav-lista-item-enlace" href="Contacto.html">Contacto</a></li>
+                
+                </ul>
+            
+            </div>
+
+        </nav>
+    
+    </header>
+
+
+        <!-- ==================== MAIN ==================== -->
+
+    <main>
+        <section class="formulario">
+
+            <form action="https://formspree.io/f/mjyvjong" method="post" autocomplete="on">
+               
+                <label class= "formulario-label" for="nombre">Nombre:<input type="text" name="nombre" required></label>
+               
+                <br>
+               
+                <label class= "formulario-label" for="correo">Correo:<input type="email" name="correo" required></label>
+               
+                <br>
+               
+                <label class= "formulario-label" for="mensaje"> Mensaje:
+                    <textarea name="mensaje" required></textarea>
+                
+                </label>
+                
+                    <br>
+                
+                    <button class="formulario-boton" type="submit">Enviar</button>
+        
+                </section>
+    
+            </main>
+
+    <!-- ==================== FOOTER ==================== -->
+
+    <footer class="informacion">
+    
+        <p class="informacion-texto">
+            POLÍTICA DE PRIVACIDAD - POLÍTICA DE COOKIES
+        
+        </p>
+       
+    </footer>
+</body>
+
+</html>

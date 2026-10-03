@@ -1,0 +1,148 @@
+/*HOJA DE ESTILOS CSS*/
+
+/*Fonts de Google Fonts*/
+
+
+* {
+    margin:0 px;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+    background-color: rgb(248, 242, 245);
+}
+
+/* selectores de etiqueta*/
+
+/*---HEADER---*/
+
+header {
+    width: 100%;
+    text-align: center;
+    font-size: 30px;
+    font-family: 'Roboto', sans-serif;
+    font-style: normal;
+}
+
+
+/*---NAV---*/
+
+li {
+    display: inline-block;
+    }
+
+/*---BODY---*/
+
+body {
+    font-family: 'Roboto', sans-serif;
+    font-size: 18px;
+}
+
+h2 {
+    font-size: 28px !important;
+    color: rgb(34, 34, 63);
+    font-family: 'Roboto', sans-serif;
+    background-color: rgb(248, 242, 245)
+}
+
+span {
+    color: rgb(255, 145, 0);
+    font-weight: bold;
+}
+
+h4 {
+    color: rgb(34, 34, 63);
+    font-family: 'Roboto', sans-serif;
+    background-color: rgb(248, 242, 245)
+}
+
+<!----FOOTER---->
+
+i {
+    color: rgb(248, 242, 245);
+    height: 20px;
+   align-items: center; 
+}
+
+
+
+
+/* selector de clase */
+
+
+/*---NAV---*/
+
+.contenedor {
+    margin: 1rem 3rem;
+    padding: 1rem;
+    color: rgb(248, 242, 245);
+    background-color: rgb(34, 34, 63);
+    font-size: 1.2rem
+}
+
+.nav-lista {
+    list-style: none;
+    text-decoration: none;
+    color: rgb(248, 242, 245);
+    background-color: rgb(34, 34, 63);
+    margin: 1rem 0;
+    padding: 0;
+}
+
+.nav-lista-item {
+    list-style: none;
+    text-decoration: none;
+    color: rgb(248, 242, 245);
+    background-color: rgb(34, 34, 63);
+}
+
+.nav-lista-item-enlace {
+    list-style: none;
+    text-decoration: none;
+    color: rgb(248, 242, 245);
+    background-color: rgb(34, 34, 63);
+}
+
+
+
+.destacado {
+    color: rgb(34, 34, 63);
+    font-style: italic;
+}
+
+.subtitulo {
+    color: rgb(34, 34, 63);
+    font-size: 38px;
+}
+
+<!----FOOTER---->
+
+.informacion {
+    padding: 10px;
+    margin: 10px auto;
+    border: 5px solid rgb(34, 34, 63);
+    font-size: 10px;
+    background-color: rgb(34, 34, 63);
+    width: 100%;
+    height:20%
+   
+}
+
+.informacion-texto {
+    padding: 2em;
+    margin: 2em auto;
+    background-color: rgb(34, 34, 63);
+    text-align: center;
+    font-size: 0.8em;
+    color: rgb(248, 242, 245);
+    font-family: 'Roboto', sans-serif;
+}
+
+
+/* selector de id */
+
+/*---NAV---*/
+
+#banner {
+    padding: 20px;
+    text-align: center;
+}

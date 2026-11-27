@@ -7,13 +7,17 @@
   
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
+<!-- TIPOGRAFIA -->
+
  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@200;700&display=swap" rel="stylesheet">
+
+  <!--ICONOS-->
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
  <link rel="stylesheet" href="CSS/STYLESHEET.CSS">
   
-    <title>Proyecto de Tecno</title>
+    <title>Talento Tech Ecommerce</title>
 
 </head>
 
@@ -21,19 +25,20 @@
 
     <!-- ==================== HEADER ==================== -->
 
-    <header>
+    <header class="header">
 
-        <img src="./IMG/logo.png" alt="Logo 
-        de la empresa">
 
         <!-- ==================== NAV ==================== -->
 
-        <nav>
+        <nav class="section-m1 navegacion">
+
+            <a href="index.html">
+                             <img src="./IMG/logo.png" alt="Logo 
+                              de la empresa"></a>
 
             <div class="contenedor">
 
                 <ul class="nav-lista">
-
                     <li class="nav-lista-item">
 
                         <a class="nav-lista-item-enlace" href="index.html">Inicio</a>
@@ -74,6 +79,15 @@
 
             </div>
 
+            <div class="mobile">
+                
+                <a href="PÁGINAS/Carrito.html"><i class="fa-solid fa-bag-shopping"></i></a>
+            
+                <i id="bar" class="fas fa-outdent"></i>
+            </div>
+
+
+
         </nav>
 
     </header>
@@ -82,16 +96,36 @@
 
     <main>
 
-        <!-- BANNER -->
+         <!-- ==================== HERO ==================== -->
 
-        <section id="banner">
+         <section class="hero">
+
+            <div class="hero-content">
+
+                <h4>¡Hacé el cambio que necesitás!</h4>
+                <h2>Súper ofertas</h2>
+                <h1>En todos los productos</h1>
+                <p>¡Aprovechá los cupones y los descuentos de hasta el 70 %!</p>
+                <button>Comprar</button>
+            </div>
+
+         </section>
+
+
+        <!-- ==================== BANNER ==================== -->
+
+        <section class="banner">
+
+            <div class="banner-content">
 
             <h4 class="destacado">Ofertas que no te podés perder</h4>
 
-            <h2 style="color: rgb(226, 187, 208);" class="subtitulo">Hasta <span>70% OFF</span> - Electrónica, Moda y
+            <h2 style="color: rgb(136, 6, 93);" class="subtitulo">Hasta <span>70% OFF</span> - Electrónica, Moda y
                 Más</h2>
 
-            <button id="banner">Ver más</button>
+            <button id="banner-boton">Ver más</button>
+
+            </div>
 
         </section>
 
@@ -101,7 +135,9 @@
        
         </section>
 
-         <!-- BANNER -->
+   
+
+
 
         <section>
        
@@ -173,8 +209,6 @@
                 <audio controls>
                     <source src="./AUDIO/1AU.mp3" type="audio/mpeg">
                     Tu navegador no soporta la reproducción de audio.
-                    autoplay
-                    loop
                 </audio>
             </dt>
         </dl>
@@ -202,20 +236,50 @@
 
     <footer class="informacion">
 
-               <i class="fa-brands fa-square-facebook"></i>
-            
-<i class="fa-brands fa-square-instagram" href="https://www.instagram.com/juliminvi_201/" 
+        <ul class="informacion-lista">
+
+             <li class="informacion-lista- item"> <a class="informacion-lista-item-enlace" href="https://www.facebook.com/">
+                
+                <i class="fa-brands fa-square-facebook"></i>
+           
+            </a>
+            </li>
+
+            <li class="informacion-lista- item">
+
+<a class="informacion-lista-item-enlace"href="https://www.instagram.com/stlernh/" target="_blank">
+
+    <i class="fa-brands fa-square-instagram"
 ></i>
 
-<i class="fa-brands fa-square-x-twitter"></i>
+</a>
 
-<i class="fa-brands fa-square-youtube"></i>
-       
-        <p class="informacion-texto">
+            </li>    
+
+           <li class="informacion-lista- item"> 
+
+<a class="informacion-lista-item-enlace" href="https://twitter.com" target="_blank"><i class="fa-brands fa-square-x-twitter"></i></a>
+
+           </li>
+
+              <li class="informacion-lista- item">
+<a class="informacion-lista-item-enlace" href="https://www.youtube.com/@juliaminvielle-wz7ph" target="_blank"><i class="fa-brands fa-square-youtube"></i></a>
+
+              </li>
+
+<li class="informacion-lista- item">
+
+        <p class="informacion-lista-texto">
  
             POLÍTICA DE PRIVACIDAD - POLÍTICA DE COOKIES</p>
-   
+  
+</li>
+
+            </ul>
+
         </footer>
+
+        <script src="JS/i.js"></script>
 </body>
 
 </html>

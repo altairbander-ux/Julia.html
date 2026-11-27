@@ -4,105 +4,398 @@
 
 
 * {
-    margin:0 px;
+    margin: 0px;
     padding: 0;
     box-sizing: border-box;
     font-family: 'Roboto', sans-serif;
-    background-color: rgb(248, 242, 245);
+    
 }
 
-/* selectores de etiqueta*/
+/*Tipografia base*/
 
-/*---HEADER---*/
-
-header {
-    width: 100%;
-    text-align: center;
-    font-size: 30px;
-    font-family: 'Roboto', sans-serif;
-    font-style: normal;
-}
-
-
-/*---NAV---*/
-
-li {
-    display: inline-block;
-    }
-
-/*---BODY---*/
-
-body {
-    font-family: 'Roboto', sans-serif;
-    font-size: 18px;
+h1 {
+    font-size: 50px;
+    line-height: 64px;
+    color: rgb(34, 34, 63);
 }
 
 h2 {
-    font-size: 28px !important;
+    font-size: 46px;
+    line-height: 54px;
     color: rgb(34, 34, 63);
-    font-family: 'Roboto', sans-serif;
-    background-color: rgb(248, 242, 245)
 }
+
+h4 {
+    font-size: 20px;
+    color: rgb(34, 34, 63);
+}
+
+h6 {
+    font-weight: 700;
+    font-size: 12px;
+}
+
+p {
+    font-size: 16px;
+    color: rgb(34, 34, 63);
+    margin: 15px 0 20px 0;
+}
+
+body {
+    width: 100%;
+}
+
+/*clases utilitarias de espaciado reutilizadas en varias secciones*/
+
+.section-p1 {
+    padding: 40px 80px;
+}
+
+.section-m1 {
+    margin: 40px 0px;
+}
+
+/* ============================================================
+   HEADER Y NAVEGACIÓN
+   Barra superior fija con logo y menú
+   ============================================================ */
+
+   .header { 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0px 5px 15px rgba(34, 34, 63, 0.06);
+    background-color: rgb(248, 242, 245);
+    padding: 20px 80px;
+    /* El header queda fijo en la parte superior al hacer scroll */
+    z-index: 999;
+    position: sticky;
+    top: 0px;
+    left: 0px;
+    
+}
+
+/*lista de navegación horizontal*/
+
+.nav-lista {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    }
+
+.nav-lista-item {
+    list-style: none;
+    padding: 0px 20px;
+}
+
+.nav-lista-item-enlace {
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 600;
+    color: rgb(34, 34, 63);
+   
+}
+
+.nav-lista-item-enlace:hover{
+    color: rgb(136, 6, 93);
+    font-size: 1.2rem;
+}
+
+/*boton hamburguesa - oculto en desktop - visible en mobile */
+
+.mobile {
+    display: none;
+    align-items: center;
+}
+
+/*boton para cerrar menú mobile*/
+
+.close {display :none;}
+
+/*Responsive: menu deslizante desde la derecha en pantallas pequeñas*/
+
+@media (max-width: 799px) {
+    .nav-lista {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    position: fixed;
+    top: 0;
+    right: -300px;
+    height: 100vh;
+    width: 300px;
+    background-color: rgb(248, 242, 245);
+    padding: 80px 0 0 10px;
+    transition:0.3s;
+    box-shadow: 0px 40px 60px rgba(0, 0, 0, 0.01);
+    }
+
+    .nav-lista-item {
+    margin-bottom:25px;}
+
+    .mobile{
+        display:flex;
+        align-items: center;
+    }
+
+    .mobile i {
+        padding-left: 20px;
+        font-size: 24px;
+        color: rgb(34, 34, 63);
+        cursor: pointer;
+    }
+
+    /*Clases que se agregan con js para mostrar el menú*/
+
+    .active {
+        right: 0px;
+    }
+
+    .close {
+        display: initial;
+        position: absolute;
+        top: 30px;
+        left: 30px;
+        font-size: 24px;
+        color: rgb(34, 34, 63);
+    }
+
+
+}
+
+
+
+/* ============================================================
+   SECCIÓN HERO
+    Imagen de fondo con texto y botón
+   ============================================================ */
+
+   .hero {
+    background-image: url('../img/hero4.jpg');
+height: 95vh;
+width:100%;
+display: flex;
+justify-content:flex-start;
+align-items: center;
+background-size: cover;
+background-position: center;
+margin-bottom: 40px;
+padding:0 80px;}
+
+.hero .hero-content { 
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+z-index: 1;
+}
+
+.hero .hero-content h4 {
+    font-size: 1rem;
+    color: rgb(136, 6, 93);
+    margin-bottom: 10px;
+}
+
+.hero .hero-content h2 {
+    font-size: 2.5rem;
+    color: rgb(34, 34, 63);
+    margin-bottom: 10px;
+}
+
+.hero .hero-content h1 {
+    font-size: 4rem;
+    color: rgb(136, 6, 93);
+    margin-bottom: 15px;
+}
+
+.hero .hero-content p {
+    font-size: 1rem;
+    color: rgb(240, 240, 240);
+    margin-bottom: 20px;
+}
+
+.hero .hero-content button {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: rgb(136, 6, 93);
+    color: rgb(240, 240, 240);
+    text-decoration: none;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-bottom: 20px;
+}
+
+.hero .hero-content button:hover {
+    background-color: rgb(34, 34, 63);
+    font-weight: bold;
+}
+
+
+
+/* Responsive hero */
+
+@media (max-width: 1200px) {
+    .hero {
+        padding: 0 60px;
+    }
+
+    .hero .hero-content {
+        width: 55%;
+        
+    }
+}
+
+@media (max-width: 992px) {
+    .hero {
+        height: 85vh;
+        padding: 0 60px;
+    }
+
+    .hero .hero-content {
+        width: 60%;
+    }
+
+    .hero .hero-content h4 {
+    font-size: 1rem;
+   
+}
+
+.hero .hero-content h2 {
+    font-size: 2.2rem;
+    
+}
+
+.hero .hero-content h1 {
+    font-size: 2.5rem;
+}
+
+.hero .hero-content p {
+    font-size: 0.9rem;
+}
+
+}
+
+
+
+@media (max-width: 768px) {
+    .hero {
+        height: 70vh;
+        padding: 0 40px;
+        justify-content: center;
+        background-position: top right;
+    }
+
+    .hero .hero-content {
+        width: 80%;
+        align-items: center;
+        text-align: center;
+    }
+
+    .hero .hero-content h4 {
+    font-size: 0.9rem;
+   
+}
+
+.hero .hero-content h2 {
+    font-size: 1.8rem;
+    
+}
+
+.hero .hero-content h1 {
+    font-size: 2.2rem;
+}
+
+}
+
+
+
+@media (max-width: 576px) {
+    .hero {
+        height: 60vh;
+        padding: 0 20px;
+        background-position: right;
+    }
+
+    .hero .hero-content {
+        width: 100%;
+    }
+
+    .hero .hero-content h4 {
+    font-size: 0.8rem;}
+   
+    .hero .hero-content h2 {
+    font-size: 1.5rem;}
+
+    .hero .hero-content h1 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;}
+
+    .hero .hero-content p {
+    font-size: 0.8rem;
+    margin-bottom: 15px;}
+
+    .hero .hero-content button {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+    }
+}
+
+
+/* ============================================================
+   SECCIÓN BANNER
+    Imagen de fondo con texto y botón
+   ============================================================ */
+
+
+.banner {
+    width: 100%;
+    height: 40vh;
+    background-image: url('../IMG/banner.jpg');
+    background-size: cover;
+    background-position: center;
+    align-items: center;
+    margin-bottom: 40px;
+}
+.banner-content {
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    text-align: center;
+     display: flex;
+    flex-direction: column;
+}
+.banner-content .h4 {
+    font-size: 1rem;
+    color: rgb(34, 34, 63);
+    margin-bottom: 10px;
+}
+
+#banner-boton {
+    display: inline-block;
+    border: none;
+    padding: 12px 25px;
+    text-align: center;
+    margin-bottom: 20px;
+    background-color: rgb(136, 6, 93);
+    color: rgb(240, 240, 240);
+     text-decoration: none;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+#banner-boton:hover { background-color: rgb(34, 34, 63);
+    font-weight: bold;}
+
+
+
 
 span {
     color: rgb(255, 145, 0);
     font-weight: bold;
 }
-
-h4 {
-    color: rgb(34, 34, 63);
-    font-family: 'Roboto', sans-serif;
-    background-color: rgb(248, 242, 245)
-}
-
-<!----FOOTER---->
-
-i {
-    color: rgb(248, 242, 245);
-    height: 20px;
-   align-items: center; 
-}
-
-
-
-
-/* selector de clase */
-
-
-/*---NAV---*/
-
-.contenedor {
-    margin: 1rem 3rem;
-    padding: 1rem;
-    color: rgb(248, 242, 245);
-    background-color: rgb(34, 34, 63);
-    font-size: 1.2rem
-}
-
-.nav-lista {
-    list-style: none;
-    text-decoration: none;
-    color: rgb(248, 242, 245);
-    background-color: rgb(34, 34, 63);
-    margin: 1rem 0;
-    padding: 0;
-}
-
-.nav-lista-item {
-    list-style: none;
-    text-decoration: none;
-    color: rgb(248, 242, 245);
-    background-color: rgb(34, 34, 63);
-}
-
-.nav-lista-item-enlace {
-    list-style: none;
-    text-decoration: none;
-    color: rgb(248, 242, 245);
-    background-color: rgb(34, 34, 63);
-}
-
-
 
 .destacado {
     color: rgb(34, 34, 63);
@@ -114,7 +407,47 @@ i {
     font-size: 38px;
 }
 
+
+/* Responsive banner */
+
+@media (max-width: 576px) {
+    .banner {
+        height: 30vh;
+    }
+
+    .banner-content {
+        padding: 0 20px;
+        height: 50%;
+    }
+.banner-content .h2 {
+        font-size: 0.9rem;
+    }
+    .banner-content .h4 {
+        font-size: 0.8rem;
+    }
+
+    #banner-boton {
+        padding: 15px;
+        font-size: 0.9rem;
+    }
+}
+
+
 <!----FOOTER---->
+
+footer {
+    width: 100%;
+    text-align: center;
+    background-color: rgb(34, 34, 63);
+    font-family: 'Roboto', sans-serif;
+    font-style: normal;
+}
+
+i {
+    color: rgb(248, 242, 245);
+    height: 20px;
+    align-items: center;
+}
 
 .informacion {
     padding: 10px;
@@ -123,26 +456,30 @@ i {
     font-size: 10px;
     background-color: rgb(34, 34, 63);
     width: 100%;
-    height:20%
-   
+    height: 20%
 }
 
-.informacion-texto {
+.informacion-lista {
+   list-style: none;
+    display: flex;
+justify-content: space-between;
+align-items: center;
+    }
+    
+
+
+.informacion-lista-item-enlace {
+    color:rgb(248, 242, 245);
+    text-decoration: none;
+    font-size: 1.2em;
+    align-items: center;
+}
+
+.informacion-lista-texto {
     padding: 2em;
     margin: 2em auto;
-    background-color: rgb(34, 34, 63);
     text-align: center;
     font-size: 0.8em;
     color: rgb(248, 242, 245);
     font-family: 'Roboto', sans-serif;
-}
-
-
-/* selector de id */
-
-/*---NAV---*/
-
-#banner {
-    padding: 20px;
-    text-align: center;
 }

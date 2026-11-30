@@ -2,33 +2,33 @@
 <html lang="es">
 
 <head>
-    
+
     <meta charset="UTF-8">
-    
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
+
     <title>Contacto</title>
 
-   <!-- TIPOGRAFÌA -->
+    <!-- TIPOGRAFÌA -->
 
- <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@200;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@200;700&display=swap" rel="stylesheet">
 
- <!--ICONOS-->
+    <!--ICONOS-->
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
 
     <!-- Estilos generales compartidos con el home -->
 
     <link rel="stylesheet" href="../CSS/STYLESHEET.CSS">
-    
+
     <!-- Estilos específicos de la página de contacto -->
-   
+
     <link rel="stylesheet" href="../estilos/contacto.css">
 
 </head>
 
-        <!-- ==================== BODY ==================== -->
+<!-- ==================== BODY ==================== -->
 
 
 <body>
@@ -43,9 +43,9 @@
         <nav class="section-m1 navegacion">
 
             <a href="../index.html">
-            
+
                 <img src="../IMG/logo.png" alt="Logo de la tienda">
-            
+
             </a>
 
             <div class="contenedor">
@@ -53,109 +53,176 @@
                 <ul class="nav-lista">
 
                     <li class="nav-lista-item"><a class="nav-lista-item-enlace" href="../index.html">Inicio</a></li>
-                    
+
                     <li class="nav-lista-item"><a class="nav-lista-item-enlace" href="Nosotros.html">Nosotros</a></li>
-                    
+
                     <li class="nav-lista-item"><a class="nav-lista-item-enlace" href="Productos.html">Productos</a></li>
-                    
+
                     <li class="nav-lista-item"><a class="nav-lista-item-enlace" href="Servicio.html">Servicio</a></li>
-                    
+
                     <li class="nav-lista-item"><a class="nav-lista-item-enlace" href="Contacto.html">Contacto</a></li>
-                
+
                 </ul>
-            
+
             </div>
 
+            <!--- mobile --->
+
+            <div class="mobile">
+
+                <a href="Carrito.html" aria-label="Carrito de compras"><i class="fa-solid fa-bag-shopping"></i></a>
+
+                <i id="bar" class="fas fa-outdent"></i>
+            </div>
+
+
         </nav>
-    
+
     </header>
 
 
-        <!-- ==================== MAIN ==================== -->
+    <!-- ==================== MAIN ==================== -->
 
     <main>
+
+        <!--FORMULARIO-->
+
         <section class="formulario">
 
-            <form action="https://formspree.io/f/mjyvjong" method="post" autocomplete="on">
-               
-                <label class= "formulario-label" for="nombre">Nombre:<input type="text" name="nombre" required></label>
-               
-                <br>
-               
-                <label class= "formulario-label" for="correo">Correo:<input type="email" name="correo" required></label>
-               
-                <br>
-               
-                <label class= "formulario-label" for="mensaje"> Mensaje:
-                    <textarea name="mensaje" required></textarea>
-                
-                </label>
-                
-                    <br>
-                
-                    <button class="formulario-boton" type="submit">Enviar</button>
-        
-                </section>
-    
-            </main>
+            <form action="https://formspree.io/f/mjyvjong" method="post" autocomplete="on" id="formularioContacto">
+
+                <span>DEJA UN MENSAJE</span>
+
+                <h2>Queremos saber de ti</h2>
+
+                <div class="campo-control">
+                    <input type="text" id="tuNombre" placeholder="Tu Nombre">
+                    <div class="texto-error"></div>
+                </div>
+
+                <div class="campo-control">
+                    <input type="text" id="tuCorreo" placeholder="E-mail">
+                    <div class="texto-error"></div>
+                </div>
+
+                <div class="campo-control">
+                    <input type="text" id="asunto" placeholder="Asunto">
+                    <div class="texto-error"></div>
+                </div>
+
+                <div class="campo-control">
+                    <textarea name="" id="tuMensaje" cols="30" rows="10" placeholder="Tu Mensaje"></textarea>
+                    <div class="texto-error"></div>
+                </div>
+
+                <button class="formulario-boton" type="submit">Enviar</button>
+
+            </form>
+
+            <!-- PERSONAS -->
+            <div class="personas">
+                <div>
+                    <img src="../IMG/1persona.jpg" alt="PERSONAL DE LA EMPRESA">
+                    <p><span>Camile Miur</span> Gerente Senior de Marketing <br> Teléfono: (011) 4225-6631 <br> Correo
+                        electrónico: contact.camile@example.com</p>
+                </div>
+                <div>
+                    <img src="../IMG/2persona.jpg" alt="PERSONAL DE LA EMPRESA">
+                    <p><span>Tomás Rendvill</span> Gerente Senior de Marketing <br> Teléfono: (011) 6678-9562 <br>
+                        Correo electrónico: contact.Tomás@example.com</p>
+                </div>
+                <div>
+                    <img src="../IMG/3persona.jpg" alt="PERSONAL DE LA EMPRESA">
+                    <p><span>Hugo Cart</span> Gerente Senior de Marketing <br> Teléfono: (011) 6368-9602 <br>
+                        Correo electrónico: contact.hugo@example.com</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- NEWSMAYO -->
+        <section class="newsmayo seccion-p1 seccion-m1">
+            <div class="newstext">
+                <h4>Subscribite al NewsMayo</h4>
+                <p>Recibí novedades de nuestra tienda y <span>ofertas exclusivas</span></p>
+            </div>
+            <div class="form">
+                <input type="text" placeholder="Tu E-mail">
+                <button>Suscribirme</button>
+            </div>
+        </section>
+
+    </main>
 
     <!-- ==================== FOOTER ==================== -->
 
     <footer class="informacion">
 
-        <ul class="informacion-lista">
-            
-            <li class="informacion-lista-item">
+        <div class="informacion-contenedor">
 
-               <a class="informacion-lista-item-enlace" href="https://www.facebook.com/">
-                
-                <i class="fa-brands fa-square-facebook"></i>
-            
-            </a>
-           
-        </li>
-                
-        <li class="informacion-lista-item">
-            
-        <a  class="informacion-lista-item-enlace" href="https://www.instagram.com/juliminvi_201/" target="_blank">
-                    
-                    <i class="fa-brands fa-square-instagram">
-                    </i>
-                
-                </a>
+            <ul class="informacion-lista">
 
-        </li>
+                <li class="informacion-lista-item">
 
-        <li class="informacion-lista-item">
-               
-                <a class="informacion-lista-item-enlace" href="https://twitter.com" target="_blank">
-                    
-                    <i class="fa-brands fa-square-x-twitter"></i>
-                
-                </a>
+                    <a class="informacion-lista-item-enlace" href="https://www.facebook.com/" target="_blank"
+                        aria-label="Facebook">
 
-        </li>
+                        <i class="fa-brands fa-square-facebook" aria-hidden="true"></i>
 
-        <li class="informacion-lista-item">
+                    </a>
 
-               <a class="informacion-lista-item-enlace" href="https://www.youtube.com/@juliaminvielle-wz7ph" target="_blank">
-                
-                <i class="fa-brands fa-square-youtube"></i>
-            
-            </a>
+                </li>
 
-        </li>
+                <li class="informacion-lista-item">
 
-        <li class="informacion-lista-item">
+                    <a class="informacion-lista-item-enlace" href="https://www.instagram.com/juliminvi_201/"
+                        target="_blank" aria-label="Instagram">
+
+                        <i class="fa-brands fa-square-instagram" aria-hidden="true">
+                        </i>
+
+                    </a>
+
+                </li>
+
+                <li class="informacion-lista-item">
+
+                    <a class="informacion-lista-item-enlace" href="https://twitter.com" target="_blank"
+                        aria-label="X (Twitter)">
+
+                        <i class="fa-brands fa-square-x-twitter" aria-hidden="true"></i>
+
+                    </a>
+
+                </li>
+
+                <li class="informacion-lista-item">
+
+                    <a class="informacion-lista-item-enlace" href="https://www.youtube.com/@juliaminvielle-wz7ph"
+                        target="_blank" aria-label="YouTube">
+
+                        <i class="fa-brands fa-square-youtube" aria-hidden="true"></i>
+
+                    </a>
+
+                </li>
+
+                <li class="informacion-lista-item">
+
+        </div>
 
         <p class="informacion-lista-texto">
             POLÍTICA DE PRIVACIDAD - POLÍTICA DE COOKIES
-        
+
         </p>
 
         </li>
-       
+
     </footer>
+
+    <script src="../JS/index.js"></script>
+    <script src="../JS/contacto.js"></script>
 </body>
 
 </html>

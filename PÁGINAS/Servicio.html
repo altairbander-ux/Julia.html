@@ -31,11 +31,11 @@
 
     <!-- ==================== HEADER ==================== -->
 
-    <header class="section-m1 navegacion">
+    <header class="header">
 
         <!-- ==================== NAV ==================== -->
 
-        <nav>
+        <nav class="section-m1 navegacion">
 
              <a href="index.html">
                              <img src="../IMG/logo.png" alt="Logo 
@@ -78,6 +78,16 @@
                 </ul>
 
             </div>
+            
+             <!--- mobile --->
+
+            <div class="mobile">
+
+                <a href="Carrito.html" aria-label="Carrito de compras"><i class="fa-solid fa-bag-shopping"></i></a>
+
+                <i id="bar" class="fas fa-outdent"></i>
+            </div>
+
 
         </nav>
 
@@ -91,13 +101,15 @@
 
     <footer class="informacion">
 
+        <div class="informacion-contenedor">
+
         <ul class="informacion-lista">
 
             <li class="informacion-lista-item">
                
-                <a class="informacion-lista-item-enlace" href="https://www.facebook.com/" target="_blank">
+                <a class="informacion-lista-item-enlace" href="https://www.facebook.com/" target="_blank" aria-label="Facebook">
                    
-                    <i class="fa-brands fa-square-facebook"></i>
+                    <i class="fa-brands fa-square-facebook" aria-hidden="true"></i>
                 
                 </a>
             
@@ -105,7 +117,7 @@
 
             <li class="informacion-lista-item">
                 
-                <a class="informacion-lista-item-enlace" href="https://www.instagram.com/stlernh/" target="_blank">
+                <a class="informacion-lista-item-enlace" href="https://www.instagram.com/stlernh/" target="_blank" aria-label="Instagram">
 
            <i class="fa-brands fa-square-instagram"  
 ></i>
@@ -115,9 +127,9 @@
 
             <li class="informacion-lista-item">
                 
-                <a class="informacion-lista-item-enlace" href="https://twitter.com" target="_blank"> 
+                <a class="informacion-lista-item-enlace" href="https://twitter.com" target="_blank" aria-label="Twitter">
             
-            <i class="fa-brands fa-square-x-twitter"></i> 
+            <i class="fa-brands fa-square-x-twitter" aria-hidden="true"></i>
         
         </a>
         
@@ -125,7 +137,7 @@
 
             <li class="informacion-lista-item">
 
-        <a class="informacion-lista-item-enlace" href="https://www.youtube.com/@juliaminvielle-wz7ph" target="_blank">
+        <a class="informacion-lista-item-enlace" href="https://www.youtube.com/@juliaminvielle-wz7ph" target="_blank" aria-label="Canal de YouTube de Julia Minvielle">
             
             <i class="fa-brands fa-square-youtube"></i>
         
@@ -134,6 +146,8 @@
             </li>
 
             <li class="informacion-lista-item">
+                
+            </div>
 
         <p class="informacion-lista-texto">
             POLÍTICA DE PRIVACIDAD - POLÍTICA DE COOKIES

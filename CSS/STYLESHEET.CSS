@@ -7,8 +7,8 @@
     margin: 0px;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Roboto', sans-serif;
-    
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+
 }
 
 /*Tipografia base*/
@@ -17,6 +17,7 @@ h1 {
     font-size: 50px;
     line-height: 64px;
     color: rgb(34, 34, 63);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 
 h2 {
@@ -60,7 +61,7 @@ body {
    Barra superior fija con logo y menú
    ============================================================ */
 
-   .header { 
+.header {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -72,16 +73,25 @@ body {
     position: sticky;
     top: 0px;
     left: 0px;
-    
+
 }
 
 /*lista de navegación horizontal*/
+
+.section-m1.navegacion {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+
 
 .nav-lista {
     display: flex;
     justify-content: center;
     align-items: center;
-    }
+}
 
 .nav-lista-item {
     list-style: none;
@@ -93,10 +103,10 @@ body {
     font-size: 1rem;
     font-weight: 600;
     color: rgb(34, 34, 63);
-   
+
 }
 
-.nav-lista-item-enlace:hover{
+.nav-lista-item-enlace:hover {
     color: rgb(136, 6, 93);
     font-size: 1.2rem;
 }
@@ -110,31 +120,34 @@ body {
 
 /*boton para cerrar menú mobile*/
 
-.close {display :none;}
+.close {
+    display: none;
+}
 
 /*Responsive: menu deslizante desde la derecha en pantallas pequeñas*/
 
 @media (max-width: 799px) {
     .nav-lista {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    position: fixed;
-    top: 0;
-    right: -300px;
-    height: 100vh;
-    width: 300px;
-    background-color: rgb(248, 242, 245);
-    padding: 80px 0 0 10px;
-    transition:0.3s;
-    box-shadow: 0px 40px 60px rgba(0, 0, 0, 0.01);
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        position: fixed;
+        top: 0;
+        right: -300px;
+        height: 100vh;
+        width: 300px;
+        background-color: rgb(248, 242, 245);
+        padding: 80px 0 0 10px;
+        transition: 0.3s;
+        box-shadow: 0px 40px 60px rgba(0, 0, 0, 0.01);
     }
 
     .nav-lista-item {
-    margin-bottom:25px;}
+        margin-bottom: 25px;
+    }
 
-    .mobile{
-        display:flex;
+    .mobile {
+        display: flex;
         align-items: center;
     }
 
@@ -170,24 +183,25 @@ body {
     Imagen de fondo con texto y botón
    ============================================================ */
 
-   .hero {
+.hero {
     background-image: url('../img/hero4.jpg');
-height: 95vh;
-width:100%;
-display: flex;
-justify-content:flex-start;
-align-items: center;
-background-size: cover;
-background-position: center;
-margin-bottom: 40px;
-padding:0 80px;}
+    height: 95vh;
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 40px;
+    padding: 0 80px;
+}
 
-.hero .hero-content { 
+.hero .hero-content {
     width: 50%;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-z-index: 1;
+    z-index: 1;
 }
 
 .hero .hero-content h4 {
@@ -243,7 +257,7 @@ z-index: 1;
 
     .hero .hero-content {
         width: 55%;
-        
+
     }
 }
 
@@ -258,22 +272,22 @@ z-index: 1;
     }
 
     .hero .hero-content h4 {
-    font-size: 1rem;
-   
-}
+        font-size: 1rem;
 
-.hero .hero-content h2 {
-    font-size: 2.2rem;
-    
-}
+    }
 
-.hero .hero-content h1 {
-    font-size: 2.5rem;
-}
+    .hero .hero-content h2 {
+        font-size: 2.2rem;
 
-.hero .hero-content p {
-    font-size: 0.9rem;
-}
+    }
+
+    .hero .hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero .hero-content p {
+        font-size: 0.9rem;
+    }
 
 }
 
@@ -294,18 +308,18 @@ z-index: 1;
     }
 
     .hero .hero-content h4 {
-    font-size: 0.9rem;
-   
-}
+        font-size: 0.9rem;
 
-.hero .hero-content h2 {
-    font-size: 1.8rem;
-    
-}
+    }
 
-.hero .hero-content h1 {
-    font-size: 2.2rem;
-}
+    .hero .hero-content h2 {
+        font-size: 1.8rem;
+
+    }
+
+    .hero .hero-content h1 {
+        font-size: 2.2rem;
+    }
 
 }
 
@@ -323,22 +337,26 @@ z-index: 1;
     }
 
     .hero .hero-content h4 {
-    font-size: 0.8rem;}
-   
+        font-size: 0.8rem;
+    }
+
     .hero .hero-content h2 {
-    font-size: 1.5rem;}
+        font-size: 1.5rem;
+    }
 
     .hero .hero-content h1 {
-    font-size: 1.8rem;
-    margin-bottom: 10px;}
+        font-size: 1.8rem;
+        margin-bottom: 10px;
+    }
 
     .hero .hero-content p {
-    font-size: 0.8rem;
-    margin-bottom: 15px;}
+        font-size: 0.8rem;
+        margin-bottom: 15px;
+    }
 
     .hero .hero-content button {
-    padding: 10px 20px;
-    font-size: 0.9rem;
+        padding: 10px 20px;
+        font-size: 0.9rem;
     }
 }
 
@@ -351,22 +369,26 @@ z-index: 1;
 
 .banner {
     width: 100%;
-    height: 40vh;
+    height: 40vh; 
     background-image: url('../IMG/banner.jpg');
     background-size: cover;
     background-position: center;
+    display: flex;
+   justify-content: space-around;
     align-items: center;
     margin-bottom: 40px;
 }
+
 .banner-content {
+    width: 50%;
     align-items: center;
     justify-content: center;
-    height: 100%;
     text-align: center;
-     display: flex;
+    display: flex;
     flex-direction: column;
 }
-.banner-content .h4 {
+
+.banner-content .destacado {
     font-size: 1rem;
     color: rgb(34, 34, 63);
     margin-bottom: 10px;
@@ -380,14 +402,16 @@ z-index: 1;
     margin-bottom: 20px;
     background-color: rgb(136, 6, 93);
     color: rgb(240, 240, 240);
-     text-decoration: none;
+    text-decoration: none;
     border-radius: 5px;
     border: none;
     cursor: pointer;
 }
 
-#banner-boton:hover { background-color: rgb(34, 34, 63);
-    font-weight: bold;}
+#banner-boton:hover {
+    background-color: rgb(34, 34, 63);
+    font-weight: bold;
+}
 
 
 
@@ -410,25 +434,46 @@ span {
 
 /* Responsive banner */
 
+@media (max-width: 992px) {
+    .banner {
+       padding: 0 60px; 
+    }
+    .banner-content {
+        width: 100%;
+    }
+    .banner-content .subtitulo {
+        font-size: 1.8em;
+     }
+
+    .banner-content .destacado {
+        font-size: 1rem;
+    }
+}
+
+
+
 @media (max-width: 576px) {
     .banner {
         height: 30vh;
+         padding: 0 20px;
+
     }
 
     .banner-content {
-        padding: 0 20px;
-        height: 50%;
+      width: 100%;
     }
-.banner-content .h2 {
-        font-size: 0.9rem;
+
+    .banner-content .subtitulo {
+        font-size: 1.5rem;
     }
-    .banner-content .h4 {
-        font-size: 0.8rem;
+
+    .banner-content .destacado {
+        font-size: 1rem;
     }
 
     #banner-boton {
         padding: 15px;
-        font-size: 0.9rem;
+        font-size: 0.7rem;
     }
 }
 
@@ -445,7 +490,7 @@ footer {
 
 i {
     color: rgb(248, 242, 245);
-    height: 20px;
+    height: 10%;
     align-items: center;
 }
 
@@ -453,23 +498,23 @@ i {
     padding: 10px;
     margin: 10px auto;
     border: 5px solid rgb(34, 34, 63);
-    font-size: 10px;
+    font-size: 1rem;
     background-color: rgb(34, 34, 63);
     width: 100%;
     height: 20%
 }
 
 .informacion-lista {
-   list-style: none;
+    list-style: none;
     display: flex;
-justify-content: space-between;
-align-items: center;
-    }
-    
+    justify-content: space-evenly;
+    align-items: center;
+}
+
 
 
 .informacion-lista-item-enlace {
-    color:rgb(248, 242, 245);
+    color: rgb(248, 242, 245);
     text-decoration: none;
     font-size: 1.2em;
     align-items: center;

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carritos de compras</title>
+    <!-- Estilos generales compartidos con el home -->
+    <link rel="stylesheet" href="../CSS/STYLESHEET.CSS">
+    <!-- Estilos específicos de la página de carrito -->
+    <link rel="stylesheet" href="../estilos/carrito.css">
+    <!--ICONOS-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="section-m1 navegacion">
+
+            <a href="../index.html">
+
+                <img src="../IMG/logo.png" alt="Logo de la tienda">
+
+            </a>
+
+            <div class="contenedor">
+
+                <ul class="nav-lista">
+
+                    <li class="nav-lista-item"><a class="nav-lista-item-enlace" href="../index.html">Inicio</a></li>
+
+                    <li class="nav-lista-item"><a class="nav-lista-item-enlace" href="Nosotros.html">Nosotros</a></li>
+
+                    <li class="nav-lista-item"><a class="nav-lista-item-enlace" href="Productos.html">Productos</a></li>
+
+                    <li class="nav-lista-item"><a class="nav-lista-item-enlace" href="Contacto.html">Contacto</a></li>
+                   
+                    <li class="nav-lista-item">
+
+                        <a class="nav-lista-item-enlace" href="Carrito.html">Carrito</a>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!--- mobile --->
+
+            <div class="mobile">
+
+                <a href="Carrito.html" aria-label="Carrito de compras"><i class="fa-solid fa-bag-shopping"></i></a>
+
+                <i id="bar" class="fas fa-outdent"></i>
+            </div>
+
+        </nav>
+        </header>
+
+        <!-- MAIN -->
+
+          <main>
+
+        <!-- tabla productos -->
+
+        <section id="cart" class="section-p1">
+            <table width="100%">
+                <thead>
+                    <tr>
+                        <td>ELIMINAR</td>
+                        <td>IMAGEN</td>
+                        <td>PRODUCTO</td>
+                        <td>PRECIO</td>
+                        <td>CANTIDAD</td>
+                        <td>SUBTOTAL</td>
+                    </tr>
+                </thead>
+                <tbody id="tabla_carrito">
+                    <tr>
+                        <td><button class="remove-btn" aria-label="Eliminar producto"><i class="far fa-times-circle"></i></button></td>
+                        <td><img src="../IMG/1productos.jpg" alt="Remera amarilla"></td>
+                        <td>Remera amarilla</td>
+                        <td>$118.19</td>
+                        <td><input type="number" value="1" min="1" aria-label="Cantidad de Remera amarilla"></td>
+                        <td>$118.19</td>
+                    </tr>
+                    <tr>
+                        <td><button class="remove-btn" aria-label="Eliminar producto"><i class="far fa-times-circle"></i></button></td>
+                        <td><img src="../IMG/2productos.jpg" alt="Pantalon crema"></td>
+                        <td>Pantalon crema</td>
+                        <td>$118.19</td>
+                        <td><input type="number" value="1" min="1" aria-label="Cantidad de Pantalon crema"></td>
+                        <td>$118.19</td>
+                    </tr>
+                    <tr>
+                        <td><button class="remove-btn" aria-label="Eliminar producto"><i class="far fa-times-circle"></i></button></td>
+                        <td><img src="../IMG/3productos.jpg" alt="Vestido rojo"></td>
+                        <td>Vestido rojo</td>
+                        <td>$1218.19</td>
+                        <td><input type="number" value="1" min="1" aria-label="Cantidad de Vestido rojo"></td>
+                        <td>$1218.19</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+
+         <!-- aplicar cupon / total del carrito -->
+        <section id="cart-add" class="section-p1">
+            <div id="coupon">
+                <h3>Aplicar Cupón</h3>
+                <div>
+                    <input type="text" placeholder="Ingresa tu cupón">
+                    <button class="normal">Aplicar</button>
+                </div>
+            </div>
+
+            <div id="subtotal">
+                <h3>Total del Carrito</h3>
+                <table>
+                    <tr>
+                        <td>Subtotal del Carrito</td>
+                        <td id="total">$335</td>
+                    </tr>
+                    <tr>
+                        <td>Envío</td>
+                        <td>Gratis</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Total</strong></td>
+                        <td><strong id="total">$335</strong></td>
+                    </tr>
+                </table>
+                <button class="normal">Proceder al pago</button>
+            </div>
+        </section>
+    </main>
+
+        <!-- ==================== FOOTER ==================== -->
+
+     <footer class="informacion">
+
+        <div class="informacion-contenedor">
+
+            <ul class="informacion-lista">
+
+                <li class="informacion-lista- item"> 
+                    
+                    <a class="informacion-lista-item-enlace"
+                        href="https://www.facebook.com/" aria-label="Facebook">
+
+                        <i class="fa-brands fa-square-facebook"></i>
+
+                    </a>
+                </li>
+
+                <li class="informacion-lista- item">
+
+                    <a class="informacion-lista-item-enlace" href="https://www.instagram.com/stlernh/" target="_blank" aria-label="Instagram">
+
+                        <i class="fa-brands fa-square-instagram"></i>
+
+                    </a>
+
+                </li>
+
+                <li class="informacion-lista- item">
+
+                    <a class="informacion-lista-item-enlace" href="https://twitter.com" target="_blank" aria-label="X"><i
+                            class="fa-brands fa-square-x-twitter"></i></a>
+
+                </li>
+
+                <li class="informacion-lista- item">
+                    <a class="informacion-lista-item-enlace" href="https://www.youtube.com/@juliaminvielle-wz7ph"
+                        target="_blank" aria-label="YouTube"><i class="fa-brands fa-square-youtube"></i></a>
+
+                </li>
+        </div>
+
+        <li class="informacion-lista- item">
+
+            <p class="informacion-lista-texto">
+
+                POLÍTICA DE PRIVACIDAD - POLÍTICA DE COOKIES</p>
+
+        </li>
+
+        </ul>
+
+    </footer>
+<script src="../JS/index.js"></script>
+<script src="../JS/carrito.js"></script>
+</body>
+</html>

@@ -17,6 +17,8 @@
 
     <link rel="stylesheet" href="CSS/STYLESHEET.CSS">
 
+    <link rel="stylesheet" href="estilos/contacto.css">
+
     <title>Talento Tech Ecommerce</title>
 
 </head>
@@ -59,12 +61,6 @@
 
                     <li class="nav-lista-item">
 
-                        <a class="nav-lista-item-enlace" href="./PÁGINAS/Servicio.html">Servicio</a>
-
-                    </li>
-
-                    <li class="nav-lista-item">
-
                         <a class="nav-lista-item-enlace" href="./PÁGINAS/Contacto.html">Contacto</a>
 
                     </li>
@@ -83,7 +79,7 @@
 
             <div class="mobile">
 
-                <a href="PÁGINAS/Carrito.html"><i class="fa-solid fa-bag-shopping"></i></a>
+                <a href="PÁGINAS/Carrito.html" aria-label="Carrito"><i class="fa-solid fa-bag-shopping"></i></a>
 
                 <i id="bar" class="fas fa-outdent"></i>
             </div>
@@ -110,7 +106,104 @@
                 <p>¡Aprovechá los cupones y los descuentos de hasta el 70 %!</p>
                 <button>Comprar</button>
             </div>
+        </section>
 
+        <!-- ==================== PRODUCTOS ==================== -->
+
+        <section class="section-productos section-p1">
+            <h2>Electrónica, Moda y Más</h2>
+            <p>Ofertas que no te podés perder</p>
+            <div class="productos-container">
+                <div class="producto">
+                    <img src="img/productos2/calular.jpg" alt="producto 1">
+                    <div class="producto-descripcion">
+                        <span>Lorem</span>
+                        <h5>Lorem ipsum dolor sit amet.</h5>
+                        <h4>$78</h4>
+                    </div>
+                    <a href="/PÁGINAS/Carrito.html" class="carrito" aria-label="Agregar al carrito">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                    </a>
+                </div>
+                <div class="producto">
+                    <img src="img/productos2/auriculares.jpg" alt="producto 1">
+                    <div class="producto-descripcion">
+                        <span>Lorem</span>
+                        <h5>Lorem ipsum dolor sit amet.</h5>
+                        <h4>$78</h4>
+                    </div>
+                    <a href="/PÁGINAS/Carrito.html" class="carrito" aria-label="Agregar al carrito">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                    </a>
+                </div>
+                <div class="producto">
+                    <img src="img/productos/f7.jpg" alt="producto 1">
+                    <div class="producto-descripcion">
+                        <span>Lorem</span>
+                        <h5>Lorem ipsum dolor sit amet.</h5>
+                        <h4>$78</h4>
+                    </div>
+                    <a href="/PÁGINAS/Carrito.html" class="carrito" aria-label="Agregar al carrito">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                    </a>
+                </div>
+                <div class="producto">
+                    <img src="img/productos/f6.jpg" alt="producto 1">
+                    <div class="producto-descripcion">
+                        <span>Lorem</span>
+                        <h5>Lorem ipsum dolor sit amet.</h5>
+                        <h4>$78</h4>
+                    </div>
+                    <a href="/PÁGINAS/Carrito.html" class="carrito" aria-label="Agregar al carrito">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                    </a>
+                </div>
+                <div class="producto">
+                    <img src="img/productos2/tablet.jpg" alt="producto 1">
+                    <div class="producto-descripcion">
+                        <span>Lorem</span>
+                        <h5>Lorem ipsum dolor sit amet.</h5>
+                        <h4>$78</h4>
+                    </div>
+                    <a href="/PÁGINAS/Carrito.html" class="carrito" aria-label="Agregar al carrito">
+                        <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+                    </a>
+                </div>
+                <div class="producto">
+                    <img src="img/productos/n6.jpg" alt="producto 1">
+                    <div class="producto-descripcion">
+                        <span>Lorem</span>
+                        <h5>Lorem ipsum dolor sit amet.</h5>
+                        <h4>$78</h4>
+                    </div>
+                    <a href="/PÁGINAS/Carrito.html" class="carrito" aria-label="Agregar al carrito">
+                        <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+                    </a>
+                </div>
+                <div class="producto">
+                    <img src="img/productos2/proyector.jpg" alt="producto 1">
+                    <div class="producto-descripcion">
+                        <span>Lorem</span>
+                        <h5>Lorem ipsum dolor sit amet.</h5>
+                        <h4>$78</h4>
+                    </div>
+                    <a href="/PÁGINAS/Carrito.html" class="carrito" aria-label="Agregar al carrito">
+                        <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+                    </a>
+                </div>
+                <div class="producto">
+                    <img src="img/productos2/tablet.jpg" alt="producto 1">
+                    <div class="producto-descripcion">
+                        <span>Lorem</span>
+                        <h5>Lorem ipsum dolor sit amet.</h5>
+                        <h4>$78</h4>
+                    </div>
+                    <a href="/PÁGINAS/Carrito.html" class="carrito" aria-label="Agregar al carrito">
+                        <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+                    </a>
+                </div>
+
+            </div>
         </section>
 
 
@@ -131,17 +224,16 @@
 
         </section>
 
-        <section id="banner">
-
-            <h2 class="subtitulo">Productos <span class="destacado">Destacados</span></h2>
-
-        </section>
+         <!-- ==================== video de productos==================== -->
 
 
+        <section class="video-contenedor">
+           
+            <div class="titulo">
 
+            <h4 class="titulo-video">Conocé más de nuestros productos</h4>
 
-
-        <section>
+            </div>
 
             <video width="600" height="400">
                 <source src="./VIDEO/PROTOTIPOOOO.mp4" type="video/mp4">
@@ -151,85 +243,17 @@
 
         </section>
 
-
-
-
-        <section>
-
-            <table border="1">
-
-                <caption>Tabla de precios y cualidades</caption>
-
-                <thead>
-
-                    <tr>
-
-                        <th>NOMBRE</th>
-
-                        <th>CORREO</th>
-
-                        <th>MENSAJE</th>
-
-                        <th COLSPAN="2">MENSAJES PENDIENTES DE RESPUESTA</th>
-
-
-                    </tr>
-
-                </thead>
-
-                <tbody>
-
-                    <tr>
-
-                        <td>JUANA</td>
-
-                        <td>JUAN@GMAIL.COM</td>
-
-                        <td>ME GUSTARON MUCHO LAS PAPAS TECNO</td>
-
-                    </tr>
-
-                    <tr>
-
-                        <td>MARIO</td>
-
-                        <td>MARIO@GMAIL.COM</td>
-
-                        <td>PAPAS FRITAS RICAS EL FIN DE SEMANA, GRACIAS A USTEDES</td>
-
-                    </tr>
-
-                </tbody>
-
-            </table>
-
+         <!-- NEWSMAYO -->
+        <section class="newsmayo seccion-p1 seccion-m1">
+            <div class="newstext">
+                <h4>Subscribite al NewsMayo</h4>
+                <p>Recibí novedades de nuestra tienda y <span>ofertas exclusivas</span></p>
+            </div>
+            <div class="form">
+                <input type="text" placeholder="Tu E-mail">
+                <button>Suscribirme</button>
+            </div>
         </section>
-
-        <p>
-        <dl>
-            <dt>
-                <audio controls>
-                    <source src="./AUDIO/1AU.mp3" type="audio/mpeg">
-                    Tu navegador no soporta la reproducción de audio.
-                </audio>
-            </dt>
-        </dl>
-        </p>
-        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Corporis pariatur minus laborum necessitatibus
-            tenetur aspernatur aliquam deleniti est dignissimos possimus inventore, distinctio, voluptatem illo
-            consequatur. Nobis quibusdam at fugiat vel.
-            Praesentium eligendi et, ad laboriosam doloremque perferendis mollitia dolore tempore, totam quos suscipit
-            vel nemo quia harum distinctio incidunt! Ratione doloribus saepe in ipsa. Qui soluta molestias quam aliquam
-            consequuntur.
-            Corrupti id repellat animi error aut veritatis officia recusandae, architecto harum consequatur perferendis
-            et sit, nisi magnam quam reprehenderit placeat dolore quos nam accusantium nemo! Dignissimos sequi vel
-            delectus. Nulla.
-            Provident exercitationem architecto repellat iste incidunt id facilis omnis, fugiat eaque hic aliquam rerum
-            officia impedit. Porro dignissimos harum, aliquam possimus iure officiis perspiciatis quaerat, omnis animi
-            accusamus quae id.
-            Exercitationem quam minus reprehenderit commodi pariatur nemo aliquid. Ea quo laudantium fugit, temporibus
-            commodi repellat dolore eveniet nemo veritatis. Omnis molestiae tempora dolor rerum distinctio amet est at
-            provident odit.</p>
 
     </main>
 
@@ -245,7 +269,7 @@
                 <li class="informacion-lista- item"> 
                     
                     <a class="informacion-lista-item-enlace"
-                        href="https://www.facebook.com/">
+                        href="https://www.facebook.com/" aria-label="Facebook">
 
                         <i class="fa-brands fa-square-facebook"></i>
 
@@ -254,7 +278,7 @@
 
                 <li class="informacion-lista- item">
 
-                    <a class="informacion-lista-item-enlace" href="https://www.instagram.com/stlernh/" target="_blank">
+                    <a class="informacion-lista-item-enlace" href="https://www.instagram.com/stlernh/" target="_blank" aria-label="Instagram">
 
                         <i class="fa-brands fa-square-instagram"></i>
 
@@ -264,13 +288,13 @@
 
                 <li class="informacion-lista- item">
 
-                    <a class="informacion-lista-item-enlace" href="https://twitter.com" target="_blank"><i
+                    <a class="informacion-lista-item-enlace" href="https://twitter.com" target="_blank" aria-label="X (Twitter)"><i
                             class="fa-brands fa-square-x-twitter"></i></a>
 
                 </li>
 
                 <li class="informacion-lista- item">
-                    <a class="informacion-lista-item-enlace" href="https://www.youtube.com/@juliaminvielle-wz7ph"
+                    <a class="informacion-lista-item-enlace" href="https://www.youtube.com/@juliaminvielle-wz7ph" aria-label="YouTube"
                         target="_blank"><i class="fa-brands fa-square-youtube"></i></a>
 
                 </li>
@@ -289,6 +313,8 @@
     </footer>
 
     <script src="JS/index.js"></script>
+    <script src="JS/productos.js"></script>
+    
 </body>
 
 </html>
